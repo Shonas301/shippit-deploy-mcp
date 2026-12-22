@@ -1,0 +1,27 @@
+{
+  "name": "shippit-deploy-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src/ test/",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "packageManager": "pnpm@10.34.10+sha512.d3f54fd81d194586d220d5aeb3989e627aa3cd0ad8a26162bae2a4a6e0a4178d5e99056d8d33f63034b0633da942c7f59f843baba3716a9837a826c9aaa01e4a",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
+    "eslint": "^9.39.5",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  }
+}
